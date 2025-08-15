@@ -1,0 +1,10 @@
+name: SPC_TopVoter
+version: 1.0
+main: dark.detraismc.topvoter.TopVoterMain
+description: Top Voter SPC
+api-version: 1.16
+author: DetraisMC
+commands:
+  topvoter:
+    description: topvoter command
+    usage: /<command>

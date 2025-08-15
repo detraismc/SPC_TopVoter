@@ -1,0 +1,43 @@
+# --------------------------------------------------------------
+#
+# TopVoter, By DetraisMC
+#
+# --------------------------------------------------------------
+
+# Languange
+Prefix: '&3[&eTop Voter&3]&f'
+Bukan: '%prefix% &ckau bukan top voter!'
+Claim: '%prefix% &aberhasil men claim hadiah top voter!'
+SudahClaim: '%prefix% &ckau sudah menclaim top voter sebelumnya!'
+ConfigReload: '%prefix% &aBerhasil menreload config plugin'
+OnlyPlayer: '%prefix% &cCommand ini hanya bisa dipakai oleh player!'
+
+# GUI
+GUI-Name: '&e&lTop Voter'
+GUI-Item-None: LIGHT_BLUE_STAINED_GLASS_PANE
+GUI-Item-None-2: RED_STAINED_GLASS_PANE
+
+# GUI Items
+GUI-ClaimTopVoter-Items: REDSTONE
+GUI-ClaimTopVoter-Name: '&f&lClaim Top Voter'
+GUI-ClaimTopVoter-Lore:
+- '&bReward:'
+- '&f- &a2x &4&lR&c&luby'
+- '&f- &a1x &4Miracle Key'
+- '&f- &a3x &5CE Key'
+- '&f- &a1x &bProfessional CE'
+
+GUI-ListTopVoter-Items: PAPER
+GUI-ListTopVoter-Name: '&bList Top Voter:'
+GUI-ListTopVoter-LoreName: '&f- &a%player%'
+
+
+# Reward
+Command-Reward:
+- 'goldencrates give %player% topvoter 1'
+
+# Top Voter
+TopVoter-Player: []
+
+TopVoter-Claim: []
+
